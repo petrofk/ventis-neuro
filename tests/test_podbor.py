@@ -64,8 +64,11 @@ class T(unittest.TestCase):
             ("спальня", 60, 0), ("детская", 45, 0), ("гостиная", 90, 0), ("кухня", 0, 90), ("санузел", 0, 75), ("постирочная", 0, 30))])
         z = p.podbor(d, tov())
         self.assertEqual(kol(z), {"R-75": 3, "pVK-10": 2, "OWK-2": 3, "DWK-3": 3, "TLH-75": 3, "DR-75": 4, "PC-75": 4})
-        self.assertEqual((z["itogo"], z["zaglushki"]), (140020, 1))
-        p.otchet(z, "")
+        self.assertEqual((z["itogo"], z["zaglushki_vk"]), (140020, 0))
+        self.assertNotIn("заглушки", p.otchet(z, ""))
+        z = p.podbor(dict(d, regulirovka=False), tov())
+        self.assertEqual(z["zaglushki_vk"], 6)
+        self.assertIn("заглушки на свободные выводы VK: 6 шт.", p.otchet(z, ""))
 
     def test_pol_i_variant(self):
         d = dict(plita="газовая", lyudi=5, vysota=3, pomeshcheniya=[dict(tip="кухня-гостиная", ploshchad=42, ustanovka="пол"),

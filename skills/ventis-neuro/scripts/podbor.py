@@ -283,8 +283,6 @@ def podbor(d, tov, dlina=TRASSA_PO_UMOLCH):
                         pred.append(f"этаж {et}, {sis}: вместо {ks[0]['kod']} можно взять {ks[0]['kod'].split('-')[0]}-{v} и {dop} × {kl} в боковые "
                                     f"выводы, магистраль Ø{MAGISTRAL[v]}, дешевле на {r_(tov[ks[0]['kod']]['cena'] - alt)} ₽. Запаса выводов почти не останется")
                     break
-        if lishn and not reg:
-            pred.append(f"этаж {et}, {sis}: {lishn} свободн. вывод(а) VK закройте заглушками, их нет в каталоге VentyFlex")
     trub = len(kuski)
     buht, muft = raskroj(kuski)
     add("R-75", buht)
@@ -334,7 +332,7 @@ def podbor(d, tov, dlina=TRASSA_PO_UMOLCH):
     return dict(obekt=d.get("obekt", "Объект"), pritok=round(P), vytyazhka=round(W), rooms=rooms, tochki=tochki, kollektory=koll,
                 trub=trub, metrov=round(metrov), kolec=kolec, spec=poz, itogo=itog, poteri=hud, vne=vne,
                 preduprezhdeniya=pred, diffuzory=dif, reshetki=resh,
-                zaglushki=sum(t["trub"] % 2 for t in tochki if "OWK-2" in t["izdelie"]))
+                zaglushki_vk=0 if reg else sum(k.get("svobodno", 0) for k in koll))
 
 
 def r_(x):
@@ -361,8 +359,8 @@ def otchet(z, istok):
           f"- вентустановка на {max(z['pritok'], z['vytyazhka'])} м³/ч, с запасом по напору;"]
     if z["diffuzory"]:
         o.append(f"- клапаны (диффузоры) Ø125: {z['diffuzory']} шт.;")
-    if z["zaglushki"]:
-        o.append(f"- заглушки на свободный вывод OWK-2: {z['zaglushki']} шт.;")
+    if z["zaglushki_vk"]:
+        o.append(f"- заглушки на свободные выводы VK: {z['zaglushki_vk']} шт., продаются отдельно, цену уточните у Вентис;")
     if z["reshetki"]:
         o.append(f"- напольные решетки 300×100: {z['reshetki']} шт.;")
     o += ["- магистрали от установки до коллекторов с утеплением, шумоглушители, забор и выброс;", "- монтаж, автоматика, доставка.", "",

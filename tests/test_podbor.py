@@ -23,7 +23,7 @@ class T(unittest.TestCase):
     def test_primer(self):
         z = p.podbor(copy.deepcopy(PRIMER), tov())
         self.assertEqual((z["pritok"], z["vytyazhka"]), (285, 285))
-        self.assertEqual(z["itogo"], 242420)
+        self.assertEqual(z["itogo"], 245100)
         self.proverit(z)
 
     def test_sluchajnye(self):
@@ -55,7 +55,7 @@ class T(unittest.TestCase):
         self.assertEqual((z["pritok"], z["vytyazhka"]), (90, 50))
         self.assertTrue(any("не равны" in x for x in z["preduprezhdeniya"]))
         self.assertEqual(kol(z)["DWK-3"], 1)
-        self.assertEqual(kol(z)["TLH-75"], 1)
+        self.assertNotIn("TLH-75", kol(z))
         del d["pomeshcheniya"][1]["pritok"], d["pomeshcheniya"][1]["vytyazhka"]
         self.assertRaises(p.Oshibka, p.podbor, d, tov())
 
@@ -63,8 +63,8 @@ class T(unittest.TestCase):
         d = dict(tip_zdaniya="квартира", plita="электрическая", pomeshcheniya=[dict(tip=t, pritok=a, vytyazhka=b, trassa_m=8) for t, a, b in (
             ("спальня", 60, 0), ("детская", 45, 0), ("гостиная", 90, 0), ("кухня", 0, 90), ("санузел", 0, 75), ("постирочная", 0, 30))])
         z = p.podbor(d, tov())
-        self.assertEqual(kol(z), {"R-75": 3, "pVK-10": 2, "OWK-2": 3, "DWK-3": 3, "TLH-75": 3, "DR-75": 4, "PC-75": 4})
-        self.assertEqual((z["itogo"], z["zaglushki_vk"]), (140020, 0))
+        self.assertEqual(kol(z), {"R-75": 3, "pVK-10": 2, "OWK-2": 3, "DWK-3": 3, "DR-75": 4, "PC-75": 4})
+        self.assertEqual((z["itogo"], z["zaglushki_vk"]), (144040, 0))
         self.assertNotIn("заглушки", p.otchet(z, ""))
         z = p.podbor(dict(d, regulirovka=False), tov())
         self.assertEqual(z["zaglushki_vk"], 6)

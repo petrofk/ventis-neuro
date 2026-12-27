@@ -1,0 +1,8 @@
+{
+  "name": "ventis-neuro",
+  "version": "1.0.0",
+  "description": "Вентис_нейро: подбор воздуховодов, коллекторов и комплектующих VentyFlex по проекту дома или квартиры",
+  "author": {"name": "Вентис", "url": "https://ventys.ru"},
+  "homepage": "https://ventys.ru/neuro/",
+  "license": "MIT"
+}

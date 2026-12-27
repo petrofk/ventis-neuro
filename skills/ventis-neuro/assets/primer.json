@@ -1,0 +1,18 @@
+{
+  "obekt": "Дом 150 м², 2 этажа",
+  "tip_zdaniya": "дом",
+  "lyudi": 4,
+  "plita": "электрическая",
+  "pomeshcheniya": [
+    {"nazvanie": "Кухня-гостиная", "tip": "кухня-гостиная", "etazh": 1, "ploshchad": 38, "vysota": 2.8, "trassa_m": 9},
+    {"nazvanie": "Кабинет", "tip": "кабинет", "etazh": 1, "ploshchad": 12, "vysota": 2.8, "lyudi": 1, "trassa_m": 11},
+    {"nazvanie": "Санузел 1", "tip": "санузел", "etazh": 1, "ploshchad": 5, "vysota": 2.8, "trassa_m": 6},
+    {"nazvanie": "Постирочная", "tip": "постирочная", "etazh": 1, "ploshchad": 6, "vysota": 2.8, "trassa_m": 5},
+    {"nazvanie": "Котельная", "tip": "котельная", "etazh": 1, "ploshchad": 7, "vysota": 2.8},
+    {"nazvanie": "Спальня родителей", "tip": "спальня", "etazh": 2, "ploshchad": 18, "vysota": 2.7, "lyudi": 2, "trassa_m": 10},
+    {"nazvanie": "Детская 1", "tip": "детская", "etazh": 2, "ploshchad": 14, "vysota": 2.7, "lyudi": 1, "trassa_m": 12},
+    {"nazvanie": "Детская 2", "tip": "детская", "etazh": 2, "ploshchad": 14, "vysota": 2.7, "lyudi": 1, "trassa_m": 14},
+    {"nazvanie": "Ванная", "tip": "ванная", "etazh": 2, "ploshchad": 8, "vysota": 2.7, "trassa_m": 7},
+    {"nazvanie": "Гардеробная", "tip": "гардеробная", "etazh": 2, "ploshchad": 6, "vysota": 2.7, "trassa_m": 8}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "data_cen": "2026-12-27",
+  "istochnik_cen": "https://ventys.ru/yml.xml",
+  "tovary": {
+    "R-75":   {"art": "1012",    "cena": 21800, "nazvanie": "Гибкий воздуховод R-75, бухта 50 м", "url": "https://ventys.ru/gibkie-vozdukhovody-ventyflex-vfl-r-75"},
+    "R-90":   {"art": "10123",   "cena": 23540, "nazvanie": "Гибкий воздуховод R-90, бухта 50 м", "url": "https://ventys.ru/gibkie-vozduhovody-ventyflex-vfl-r-90-50-m"},
+    "VK-6":   {"art": "1013",    "cena": 13860, "nazvanie": "Распределительная коробка VK-6, 6 выводов, без регулировки", "url": "https://ventys.ru/vozdukhoraspredelitelnaya-korobka-na-6-vyvodov-ventyflex-vfl-vk-6-75-125"},
+    "VK-10":  {"art": "1014",    "cena": 17050, "nazvanie": "Распределительная коробка VK-10, 10 выводов, без регулировки", "url": "https://ventys.ru/vozdukhoraspredelitelnaya-korobka-na-10-vyvodov-ventyflex-vfl-vk-10-75-160"},
+    "VK-15":  {"art": "1015",    "cena": 19470, "nazvanie": "Распределительная коробка VK-15, 15 выводов, без регулировки", "url": "https://ventys.ru/vozdukhoraspredelitelnaya-korobka-na-15-vyvodov-ventyflex-vfl-vk-15-75-200"},
+    "VK-18":  {"art": "1016",    "cena": 21780, "nazvanie": "Распределительная коробка VK-18, 18 выводов, без регулировки", "url": "https://ventys.ru/vozdukhoraspredelitelnaya-korobka-na-18-vyvodov-ventyflex-vfl-vk-18-75-200"},
+    "pVK-6":  {"art": "1037",    "cena": 16170, "nazvanie": "Распределительная коробка pVK-6, 6 выводов, с регулировкой", "url": "https://ventys.ru/vozduhoraspredelitelnaya-korobka-na-6-reg-vyvodov-ventyflex-vfl-vk-6-75-125"},
+    "pVK-10": {"art": "1034",    "cena": 18700, "nazvanie": "Распределительная коробка pVK-10, 10 выводов, с регулировкой", "url": "https://ventys.ru/reguliruemaya-vozdukhoraspredelitelnaya-korobka-na-10-vyvodov-ventyflex-vfl-vk-10-75-160"},
+    "pVK-15": {"art": "1039",    "cena": 21780, "nazvanie": "Распределительная коробка pVK-15, 15 выводов, с регулировкой", "url": "https://ventys.ru/vozduhoraspredelitelnaya-korobka-na-15-reg-vyvodov-ventyflex-vfl-pvk-15-75-200"},
+    "pVK-18": {"art": "1038",    "cena": 24200, "nazvanie": "Распределительная коробка pVK-18, 18 выводов, с регулировкой", "url": "https://ventys.ru/vozduhoraspredelitelnaya-korobka-na-18-reg-vyvodov-ventyflex-vfl-pvk-18-75-200"},
+    "OWK-2":  {"art": "1045",    "cena": 3520,  "nazvanie": "Потолочная коробка AMGA OWK-2-75-125, до 2 труб", "url": "https://ventys.ru/potolochnaya-korobka-ventyflex-amga-owk-2-75-125"},
+    "DWK-3":  {"art": "1017-3",  "cena": 3960,  "nazvanie": "Потолочная коробка удлиненная DWK-3-75-125, до 3 труб", "url": "https://ventys.ru/potolochnaya-korobka-udl-ventyflex-vfl-dwk-3-75-125-300"},
+    "RPF":    {"art": "",        "cena": 3850,  "nazvanie": "Напольный пленум RPF-300×100/75×2", "url": "https://ventys.ru/plenum-napolnyiy-na-dva-vyhoda-ventyflex-vfl-rpf-300h100-75h2"},
+    "TLH-75": {"art": "10332",   "cena": 600,   "nazvanie": "Соединительный клапан TLH-75, без регулировки", "url": "https://ventys.ru/soedinitelnyiy-klapan-ventyflex-vfl-tlh-75"},
+    "TH-75":  {"art": "1033",    "cena": 880,   "nazvanie": "Соединительный клапан TH-75, с регулировкой", "url": "https://ventys.ru/reguliruemyy-soedinitelnyy-klapan-ventyflex-vfl-th-75"},
+    "TL-75":  {"art": "1046",    "cena": 940,   "nazvanie": "Ирисовый клапан TL-75, ставится в TLH-75", "url": "https://ventys.ru/reguliruemyiy-soedinitelnyiy-klapan-ventyflex-vfl-tl-75-irisovyiy-bez-flanca-tlh-75"},
+    "DR-75":  {"art": "1021",    "cena": 825,   "nazvanie": "Уплотнительное кольцо DR-75, комплект 10 шт.", "url": "https://ventys.ru/montazhnoe-uplotnitelnoe-koltso-ventyflex-vfl-dr-75"},
+    "VM-75":  {"art": "1022",    "cena": 470,   "nazvanie": "Соединительная муфта VM-75", "url": "https://ventys.ru/soedinitelnaya-mufta-ventyflex-vfl-vm-75"},
+    "BB-75":  {"art": "1046",    "cena": 990,   "nazvanie": "Отвод 90° BB-75", "url": "https://ventys.ru/otvod-90-gradusov-ventyflex-vfl-bb-75-plastik"},
+    "PC-75":  {"art": "1032",    "cena": 2420,  "nazvanie": "Клипса PC-75, комплект 25 шт.", "url": "https://ventys.ru/klipsa-krepleniya-vozdukhovoda-r-75-ventyflex-vfl-pc-75-25-sht"}
+  }
+}

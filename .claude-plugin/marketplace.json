@@ -1,0 +1,8 @@
+{
+  "name": "ventis",
+  "owner": {"name": "Вентис"},
+  "description": "Скиллы компании Вентис",
+  "plugins": [
+    {"name": "ventis-neuro", "source": "./", "description": "Подбор оборудования и комплектующих VentyFlex по проекту"}
+  ]
+}

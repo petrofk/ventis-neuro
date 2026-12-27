@@ -10,7 +10,7 @@ description: >-
 license: MIT
 compatibility: Python 3.8+ для точного расчета. Без Python работает по таблицам. Интернет нужен только для текущих цен.
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   author: Вентис
   site: https://ventys.ru
 ---

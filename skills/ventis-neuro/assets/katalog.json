@@ -14,6 +14,7 @@
     "pVK-18": {"art": "1038",    "cena": 24200, "nazvanie": "Распределительная коробка pVK-18, 18 выводов, с регулировкой", "url": "https://ventys.ru/vozduhoraspredelitelnaya-korobka-na-18-reg-vyvodov-ventyflex-vfl-pvk-18-75-200"},
     "OWK-2":  {"art": "1045",    "cena": 3520,  "nazvanie": "Потолочная коробка AMGA OWK-2-75-125, до 2 труб", "url": "https://ventys.ru/potolochnaya-korobka-ventyflex-amga-owk-2-75-125"},
     "DWK-3":  {"art": "1017-3",  "cena": 5900,  "nazvanie": "Адаптер к решетке DWK-3-75-125, до 3 труб", "url": "https://ventys.ru/potolochnaya-korobka-udl-ventyflex-vfl-dwk-3-75-125-300"},
+    "WDV-2":  {"art": "1018",    "cena": 3790,  "nazvanie": "Прямой проход через стену или перекрытие WDV-2-75-125, до 2 труб", "url": "https://ventys.ru/pryamoy-prokhod-cherez-stenu-perekrytie-ventyflex-vfl-wdv-2-75-125"},
     "RPF":    {"art": "",        "cena": 3850,  "nazvanie": "Напольный пленум RPF-300×100/75×2", "url": "https://ventys.ru/plenum-napolnyiy-na-dva-vyhoda-ventyflex-vfl-rpf-300h100-75h2"},
     "TLH-75": {"art": "10332",   "cena": 600,   "nazvanie": "Соединительный клапан TLH-75, без регулировки", "url": "https://ventys.ru/soedinitelnyiy-klapan-ventyflex-vfl-tlh-75"},
     "TH-75":  {"art": "1033",    "cena": 880,   "nazvanie": "Соединительный клапан TH-75, с регулировкой", "url": "https://ventys.ru/reguliruemyy-soedinitelnyy-klapan-ventyflex-vfl-th-75"},
